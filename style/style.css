@@ -13,24 +13,31 @@ body{
     background-color: #1A0B2E;
     font-family: "Inter", sans-serif;
 }
+.textHead{
+    color: #FFFFFF;
+}
 
 .btnPrimary{
-    /* background-color: #30b868; */
     background: linear-gradient( 21deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100%);
     width: 185px;
     height: 45px;
     border: none;
     border-radius: 50px;
     color: whitesmoke;
-    font-style: semi-bold;
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 400;
     cursor: pointer;
     transition: all 0.9s ease;
 }
 .btnPrimary:hover{
     transform: scale(1.5);
     box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+hr{
+    border: none;
+    height: .07px;
+    background-color: gray;
+    margin-bottom: 10px;
 }
 
 
@@ -39,6 +46,7 @@ body{
 
 /* header section */
 /* nav section start */
+
 .logoAn{
     text-decoration: none;
 }
@@ -48,7 +56,7 @@ body{
     font-weight: 700;
 }
 .logoGradient{
-    background: linear-gradient(45deg, rgb(247,233,63) 0%, rgb(251,9,180)50%, rgb(145,0,248)100%);
+    background: linear-gradient( 45deg, #F7E93F 8%, #FB09B4 51%, #9100F8 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-weight: 700;
@@ -61,7 +69,7 @@ body{
     display: flex;
     list-style: none;
     gap: 3rem;
-    margin-top: 20px;
+    margin-top: 15px;
 }
 .navSection ul li{
     list-style: none;
@@ -73,5 +81,375 @@ body{
     font-size: 16px;
     font-weight: 500;
 }
+#menuBar{
+    display: none;
+}
+
+.menubarStyle{
+    font-size: 25px;
+}
 /* nav section end */
+/* banner section start */
+.bannerSection{
+    background-image: url("../img/hero-bg.png");
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    position:relative;
+    background-size: contain;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+
+}
+.bannerContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    gap: 40px;
+}
+.microPhone{
+    height: 30vw;
+    width: 30vw;
+    max-width: 350px;
+    max-height: 350px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #F7E945 11%, #FB09B4 51%, #9100F8 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: auto;
+    left: auto;
+    transform: none;
+    /* top: 39%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    z-index: 1;
+    color: whitesmoke;
+}
+.newBadge{
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    background-color: #00FF88;
+    color: black;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+.mircroImg{
+    width: 33%;
+    height: auto;
+    object-fit: contain;
+    animation: rotateCircle 10s linear infinite;
+}
+@keyframes rotateCircle {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+} 
+ 
+.bannerText{
+    margin-top: 430px;
+}
+.textHead{
+    font-size: 3.75rem;
+    font-weight: 900;
+}
+.textHeadpara{
+    font-size: 1rem;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+.btnMargin{
+    margin-top: 25px;
+}
+.btnSpotify{
+    background: linear-gradient( 21deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100%);
+    width: 185px;
+    height: 45px;
+    border: none;
+    border-radius: 50px;
+    color: whitesmoke;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.9s ease;
+}
+.btnSpotify:hover{
+    transform: scale(1.5);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+.emailBtn{
+    background-color: transparent;
+    color: #00FF88;
+    border: 2px solid #00FF88;
+    border-radius: 50px;
+    height: 45px;
+    width: 150px;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.9s ease;
+}
+.emailBtn:hover{
+    transform: scale(1.5);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+.emailIcon{
+    color: #00FF88;
+    margin-right: 5px;
+}
+/* banner section end */
+/* ------------------------ */
+/* poadcast section start */
+.poadCast{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #FFFFFF;
+}
+.poadHead{
+    font-size: 3rem;
+    font-weight: 700;
+}
+.poadPara{
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 10px;
+}
+/* poadcast section end */
+/* --------------------------- */
+/* website traffic section start */
+
+.webOdit{
+    display:flex;
+    gap:65px;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    margin-top: 80px;
+}
+.monListeners{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-width:120px;
+}
+
+.userNumber{
+    font-size:3rem;
+    font-weight:900;
+    color: #00FF88;
+    line-height:1;
+}
+
+.userDes{
+    margin-top:10px;
+    font-size:16px;
+    font-weight: 400;
+    color:#FFFFFF;
+}
+/* web traffic section end */
+/* ---------------------------- */
+/* choose techwave section start */
+.chooseColor{
+    background-color: #230E3D;
+    color: #FFFFFF;
+}
+.chooseWeb{
+    align-items: center;
+    text-align: center;
+    margin: 5rem 0rem 2.5rem 0rem;
+}
+.chooseTitle{
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.gridTech{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3, 225px);
+    gap: 30px;
+    margin-bottom: 100px;
+
+}
+.headPhone{
+    grid-row: span 2;
+    background-color:rgba(53, 17, 101, 0.4);
+    padding: 150px 40px 100px 40px;
+    border-radius: 40px;
+}
+.gridDivice{
+    grid-column: span 2;
+    background-color:rgba(53, 17, 101, 0.4);
+    padding: 40px 40px 40px 40px;
+    border-radius: 40px;
+}
+.gridResource{
+    background-color:rgba(53, 17, 101, 0.4);
+    padding: 40px;
+    border-radius: 40px;
+}
+.gridHeading{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+.gridDesdiv{
+    margin-top: 0.625rem;
+}
+.gridDes{
+    font-size: .80rem;
+    font-weight: 400;
+}
+/* techwave section end */
+/* --------------------------- */
+/* featured section start */
+.featuredEpi{
+    color: #FFFFFF;
+}
+.featuredCard{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    color: #FFFFFF;
+}
+.featCard{
+    border-radius: 15px;
+    overflow: hidden;
+    background-color:rgba(53, 17, 101, 0.4);
+    display: flex;
+    flex-direction: column;
+}
+.iframeDiv{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+.iframeDiv iframe{
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+}
+.fCard{
+    margin-bottom: 2px;
+}
+iframe{
+    width: 100%;
+    height: 100%;
+}
+.vTitle{
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.vDes{
+    font-size: 1rem;
+    font-weight: 400;
+    padding: 0px 25px;
+}
+.vImg{
+    padding: 5px 5px 0px 25px;
+    margin: 11px 5px 20px 0px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.time{
+    color: #00FF88;
+}
+/* featured section end */
+.hostSection{
+    margin-top: 50px;
+}
+.hostParent{
+    color: #FFFFFF;
+}
+.hostHead{
+    align-items: center;
+    text-align: center;
+}
+.hostDetails{
+    background-color:rgba(53, 17, 101, 0.4);
+    display: flex;
+    gap: 1.75rem;
+    padding: 2.75rem;
+    border-radius: 2.75rem;
+    margin-top: 40px;
+}
+.hostAlex{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 15px;
+
+
+}
+.hostDes{
+    margin-top: 15px;
+    padding: 5px 10px 5px 0px;
+    text-align: justify;
+}
+.alexDiv{
+    padding: 20px 20px 10px 0px;
+}
+.alexSocial{
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+}
+/* host section end */
+/* footer section start */
+.footer{
+    margin-top: 120px;
+    background-image: url(../img/footer-bg.png);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    width: 100%;
+    min-height: 400px;
+    padding: 80px 20px;
+    text-align: center;
+    color: #FFFFFF;
+}
+#logoSize{
+    font-size: clamp(2.2rem, 6vw, 4.3rem);
+}
+.socialLink{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 33px;
+    margin-bottom: 25px;
+}
+.socialLink a{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 14px;
+    color: #ddd;
+    text-decoration: none;
+}
+.socialLink img{
+    width: 18px;
+}
+.copyRight{
+    margin-top: 30px;
+    font-size: 12px;
+    color: #FFFFFF;
+}
 
