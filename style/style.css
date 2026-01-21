@@ -112,26 +112,6 @@ hr{
     position: relative;
     gap: 40px;
 }
-.microPhone{
-    height: 30vw;
-    width: 30vw;
-    max-width: 350px;
-    max-height: 350px;
-    border-radius: 50%;
-    background: linear-gradient(45deg, #F7E945 11%, #FB09B4 51%, #9100F8 100%);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: absolute;
-    top: auto;
-    left: auto;
-    transform: none;
-    /* top: 39%;
-    left: 50%;
-    transform: translate(-50%, -50%); */
-    z-index: 1;
-    color: whitesmoke;
-}
 .newBadge{
     position: absolute;
     top: 20px;
@@ -144,8 +124,37 @@ hr{
     border: none;
     border-radius: 20px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    animation: continuousShake 2s infinite;
+    transition: animation 0.3s ease;
 }
-.mircroImg{
+.newBadge:hover {
+    animation: none;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+@keyframes continuousShake {
+    0%, 100% { transform: translateX(0) rotate(0); }
+    25% { transform: translateX(-2px) rotate(-5deg); }
+    75% { transform: translateX(2px) rotate(5deg); }
+}
+.animitionDiv{
+    position: absolute;
+    max-width: 100%;
+    max-height: 350px;
+    
+
+}
+.circleImg{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: none;
+}
+.microPhone{
+    position: absolute;
+    top: 25%;
+    left: 33%;
     width: 33%;
     height: auto;
     object-fit: contain;
@@ -159,6 +168,7 @@ hr{
         transform: rotate(360deg);
     }
 } 
+
  
 .bannerText{
     margin-top: 430px;
@@ -407,6 +417,15 @@ iframe{
 .alexDiv{
     padding: 20px 20px 10px 0px;
 }
+.socialCircle{
+    height: 40px;
+    width: 40px;
+    border: .5px solid #533C72;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 .alexSocial{
     display: flex;
     gap: 8px;
@@ -415,41 +434,121 @@ iframe{
 /* host section end */
 /* footer section start */
 .footer{
-    margin-top: 120px;
+    margin-top: 100px;
     background-image: url(../img/footer-bg.png);
     background-repeat: no-repeat;
-    background-size: 100% auto;
+    background-size: cover;
+    background-position: center;
     width: 100%;
     min-height: 400px;
-    padding: 80px 20px;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
     color: #FFFFFF;
+    box-sizing: border-box;
+}
+.footerContainer{
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
 }
 #logoSize{
     font-size: clamp(2.2rem, 6vw, 4.3rem);
 }
-.socialLink{
+.socialLinks{
     display: flex;
     justify-content: center;
-    gap: 20px;
+    align-items: center;
+    gap: 15px;
     flex-wrap: wrap;
-    margin-top: 33px;
-    margin-bottom: 25px;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 600px;
 }
-.socialLink a{
+.socialLink{
     display: flex;
     align-items: center;
-    gap: 40px;
-    font-size: 14px;
-    color: #ddd;
+    color: #FFFFFF;
+    gap: 20px;
+    font-size: 12px;
     text-decoration: none;
+    padding: 8px 16px;
+    transition: all .6s ease;
+}
+.socialLink:hover{
+    background-color: rgba(255,255,255,.03);
+    transform: translate(-3px);
 }
 .socialLink img{
     width: 18px;
+    height: 18px;
+    object-fit: contain;
 }
 .copyRight{
     margin-top: 30px;
     font-size: 12px;
     color: #FFFFFF;
+    opacity: 0.8;
 }
+
+
+/* media section */
+
+@media screen and (min-width: 576px) and (max-width: 992px){
+    #subScribeBtn, .navSection{
+        display: none;
+    }
+    #menuBar{
+       display: block;
+       color: #FFFFFF;
+       font-size: 40px;
+    }
+
+    .gridTech{
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(1, 300px);
+        margin-bottom: 50px;
+    }
+    .headPhone{
+        grid-column: span 2;
+        grid-row: span 1;
+        padding: 40px 40px 40px 40px !important;
+    }
+    .gridResource{
+        grid-column: span 2;
+    }
+
+    .featuredCard{
+        grid-template-columns: repeat(1,1fr);
+        
+    }
+    
+
+
+    .footer{
+        background-size: cover;
+        min-height: 300px;
+        padding: 30px 15px;
+        margin-top: 60px;
+    }
+    .socialLinks{
+        gap: 10px;
+        margin: 15px 0;
+    }
+    .socialLink{
+        padding: 6px;
+        font-size: 12px;
+        gap: 6px;
+    }
+    .socialLink img{
+        width: 16px;
+        height: 16px;
+    }
+}
+
 

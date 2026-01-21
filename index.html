@@ -28,7 +28,7 @@
                 </ul>
             </div>
             <div>
-                <button class="btnPrimary" type="button">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+                <button class="btnPrimary" id="subScribeBtn" type="button">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
             </div>
             <div id="menuBar">
                 <i class="fa-solid fa-bars menubarStyle"></i>
@@ -42,9 +42,11 @@
         <!-- banner section started -->
         <section class="bannerSection">
             <div class="bannerContent">
-                <div class="microPhone">
+                    
+                <div class="animitionDiv">
                     <span class="newBadge">NEW</span>
-                    <img src="./img/microphone.png" alt="microPhone" class="mircroImg">
+                    <img src="./img/hero-circle.png" alt="gradient circle" class="circleImg">
+                    <img src="./img/microphone.png" alt="microPhone" class="microPhone">
                 </div>
                 <div class="bannerText">
                     <h1 class="textHead">TechWave</h1>
@@ -64,7 +66,7 @@
         <section class="defaultPadding poadCast">
             <div>
                 <h2 class="poadHead">About the Podcast</h2>
-                <p class="poadPara">TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.We break down complex topics into digestible insights, explore productivity strategies that actually work,and share stories of personal growth from industry leaders. <br><br><br>
+                <p class="poadPara">TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.We break down complex topics into digestible insights, explore productivity strategies that actually work,and share stories of personal growth from industry leaders. <br><br>
                 Join thousands of young professionals and tech enthusiasts who start their day with TechWave.</p>
             </div>
            
@@ -87,7 +89,7 @@
                 </div>
 
                 <div class="monListeners">
-                    <span class="userNumber">4.9<i class="fa-solid fa-star"></i></span>
+                    <span class="userNumber">4.9 ★</i></span>  <!--<i class="fa-solid fa-star"> doesn't match with figma that's why i don't use fontawesome -->
                     <span class="userDes">Average Rating</span>
                 </div>
                 <div class="monListeners">
@@ -208,16 +210,16 @@
                         <h3 class="hostAlex">Alex Kumar</h3>
                         <p class="gridDes hostDes">Tech entrepreneur, productivity expert, and lifelong learner. Alex has been in the tech industry for over 10 years, working with startups and Fortune 500 companies. Through TechWave, Alex shares insights from industry leaders and practical advice for anyone looking to grow in tech.</p>
                         <div class="alexSocial">
-                            <div>
+                            <div class="socialCircle">
                                 <img src="./img/linkedin.png" alt="linkdin">
                             </div>
-                            <div>
+                            <div class="socialCircle">
                                 <img src="./img/x.png" alt="x">
                             </div>
-                            <div>
+                            <div class="socialCircle">
                                 <img src="./img/instagram.png" alt="instagram">
                             </div>
-                            <div>
+                            <div class="socialCircle">
                                 <img src="./img/youtube.png" alt="YouTube">
                             </div>
                         </div>
@@ -229,15 +231,15 @@
      </main>
      <!-- footer section start -->
     <footer class="footer">
-        <div class="">
+        <div class="defaultPadding footerContainer">
             <a href="#" class="logoAn">
                 <h1 class="logo" id="logoSize">Teach<span class="logoGradient">W</span><span class="logoGradient">a</span><span class="logoGradient">v</span><span class="logoGradient">e</span></h1>
             </a>
-            <div class="socialLink">
-                <a href="#"><img src="./img/spotify.png" alt="">Spotify</a>
-                <a href="#"><img src="./img/apple-podcast.png" alt="">Apple Podcasts</a>
-                <a href="#"><img src="./img/youtube-podcast.png" alt="">YouTube</a>
-                <a href="#"><img src="./img/twitter.png" alt="">Twitter</a>
+            <div class="socialLinks">
+                <a href="#" class="socialLink"><img src="./img/spotify.png" alt="">Spotify</a>
+                <a href="#" class="socialLink"><img src="./img/apple-podcast.png" alt="">Apple Podcasts</a>
+                <a href="#" class="socialLink"><img src="./img/youtube-podcast.png" alt="">YouTube</a>
+                <a href="#" class="socialLink"><img src="./img/twitter.png" alt="">Twitter</a>
             </div>
             <p class="copyRight">© 2026 TechWave Podcast. All rights reserved.</p>
         </div>
