@@ -603,5 +603,23 @@ iframe{
     .hostDes{
         text-align: center;
     }
+    .footer{
+        background-size: 180% auto;
+        min-height: 280px;
+        background-position: center 42%;
+        padding: 20px 10px;
+    }
+    .socialLinks{
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .socialLink{
+        width: 180px;
+        justify-content: center;
+    }
+    .logo{
+        font-size: 2rem;
+    }
+
 }
 
