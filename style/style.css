@@ -551,4 +551,57 @@ iframe{
     }
 }
 
+@media screen and (max-width:576px) {
+    #subScribeBtn, .navSection{
+        display: none;
+    }
+    #menuBar{
+       display: block;
+       color: #FFFFFF;
+       font-size: 40px;
+    } 
+    .textHead{
+    font-size: 2.5rem;
+    }
+    .poadHead{
+    font-size: 2rem;
+    }
+    .chooseTitle{
+        font-size: 2rem;
+    }
+    .gridTech{
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: repeat(1, 285px);
+        margin-bottom: 50px;
+    }
+    .headPhone{
+    grid-row:span 1;
+    padding: 70px 40px 70px 40px;
+    }
+    .featuredCard{
+        grid-template-columns: repeat(1,1fr);
+        
+    }
+    .chooseWeb{
+        margin: 2rem 0rem 2.5rem 0rem;
+    }
+    .hostDetails{
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .alexDiv{
+        justify-content: center;
+        text-align: center;
+    }
+    .alexSocial{
+        justify-content: center;
+    }
+    .hostAlex{
+        margin-top: 0px;
+    }
+    .hostDes{
+        text-align: center;
+    }
+}
 
