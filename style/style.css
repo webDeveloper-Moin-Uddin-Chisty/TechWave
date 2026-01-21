@@ -39,11 +39,6 @@ hr{
     background-color: gray;
     margin-bottom: 10px;
 }
-
-
-
-
-
 /* header section */
 /* nav section start */
 
@@ -295,7 +290,6 @@ hr{
     grid-template-rows: repeat(3, 225px);
     gap: 30px;
     margin-bottom: 100px;
-
 }
 .headPhone{
     grid-row: span 2;
@@ -527,9 +521,6 @@ iframe{
         grid-template-columns: repeat(1,1fr);
         
     }
-    
-
-
     .footer{
         background-size: cover;
         min-height: 300px;
